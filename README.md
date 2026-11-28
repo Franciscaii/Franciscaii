@@ -108,7 +108,7 @@ Japonés y Coreano: Conocimientos básicos adquiridos de manera autodidacta, enf
 
 ## 🎨 Pasatiempos y Hobbies  
 🌱 Cultivar mis propios vegetales.
-⛰️ Escalar montañas y cerros. 
+⛰️ Escalar cerros. 
 
 
 
