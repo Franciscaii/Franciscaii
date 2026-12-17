@@ -88,4 +88,4 @@ Las duraciones de Coursera corresponden a las estimaciones publicadas para cada 
 
 ## 🌱 Fuera del código
 
-Cuando no estoy programando, disfruto cultivar mis propios vegetales y subir cerros. Hablo español nativo, tengo un nivel básico de inglés y estudio japonés y coreano de forma autodidacta, principalmente para desarrollar mi comprensión auditiva.
+Cuando no estoy programando, disfruto cultivar mis propios vegetales y subir cerros. Hablo español nativo, tengo un nivel básico de inglés.
